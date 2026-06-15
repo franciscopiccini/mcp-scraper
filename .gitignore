@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtualenv (contiene paths absolutos de la máquina)
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# Editor / IDE local
+.claude/
+.idea/
+.vscode/
+
+# Secretos — nunca versionar (las credenciales del proxy viven fuera del repo,
+# en ../secrets/oxylabs/proxy-residential.txt; este patrón es defensa en profundidad)
+secrets/
+*.secret
+*-residential.txt
